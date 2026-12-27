@@ -1,6 +1,6 @@
 {
   "_說明": "由 update_publications.py 自動產生（每週一次）。請勿手動編輯；要排除或補論文請改 people.json 的 scholar.exclude_doi / scholar.extra。",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "source_note": "以各老師 ORCID 為主，無 ORCID 時使用 OpenAlex；老師確認過 ORCID 者另以 OpenAlex 依 ORCID 補齊。",
   "counts": {
     "yu-chen-tsai": 6,
@@ -10,13 +10,13 @@
     "wei-ting-chao": 6,
     "ren-shiang-chen": 2,
     "ya-lan-chang": 3,
-    "hui-chen-lin": 10,
+    "hui-chen-lin": 11,
     "i-min-tso": 11,
     "yi-ching-lin": 3,
-    "jyh-min-chiang": 11,
-    "shao-lun-liu": 22,
+    "jyh-min-chiang": 12,
+    "shao-lun-liu": 23,
     "colin-kuo-chang-wen": 18,
-    "chung-te-chang": 17,
+    "chung-te-chang": 18,
     "li-wei-wu": 10,
     "bin-yan-hsu": 16
   },
@@ -68,7 +68,7 @@
     "mingli-hsieh": [
       {
         "year": 2025,
-        "date": "2025-05-01",
+        "date": "2025-05-19",
         "title": "Effects of p53 on the Regulation of Carbonic Anhydrase 8 in Human Colorectal Cancer Cells: Interaction Between p53 and Sp1",
         "journal": "Cell Biochemistry and Function",
         "doi": "10.1002/cbf.70081"
@@ -96,7 +96,7 @@
       },
       {
         "year": 2024,
-        "date": "2024-04-01",
+        "date": "2024-04-03",
         "title": "Effects of down‐regulated carbonic anhydrase 8 on cell survival and glucose metabolism in human colorectal cancer cell lines",
         "journal": "Cell Biochemistry and Function",
         "doi": "10.1002/cbf.4001"
@@ -294,7 +294,7 @@
     "wei-ting-chao": [
       {
         "year": 2026,
-        "date": "2026-06-01",
+        "date": "2026-06-04",
         "title": "Acalabrutinib Versus Venetoclax Plus Obinutuzumab in Treatment‐Naive Chronic Lymphocytic Leukemia: A Real‐World Propensity Score‐Matched Study",
         "journal": "Cancer Medicine",
         "doi": "10.1002/cam4.72022"
@@ -419,6 +419,13 @@
       },
       {
         "year": 2022,
+        "date": "2022-08-01",
+        "title": "The Experience of International Medical Evacuation for Citizens Abroad During COVID-19 Pandemic at Kaohsiung International Airport",
+        "journal": "Epidemiology bulletin",
+        "doi": "10.6525/teb.202208_38(15).0002"
+      },
+      {
+        "year": 2022,
         "date": "2022-01-01",
         "title": "A Multi-Species Comparison and Evolutionary Perspectives on Ion Regulation in the Antennal Gland of Brachyurans",
         "journal": "Frontiers in Physiology",
@@ -498,7 +505,7 @@
       },
       {
         "year": 2023,
-        "date": "2023-02-01",
+        "date": "2023-02-02",
         "title": "Nocturnal and diurnal predator and prey interactions with crab spider color polymorphs",
         "journal": "Behavioral Ecology and Sociobiology",
         "doi": "10.1007/s00265-023-03291-0"
@@ -556,6 +563,13 @@
         "title": "Spatiotemporal dynamics of canopy litterfall and fine-root production in subtropical humid forests and challenges for remote sensing-based regional monitoring",
         "journal": "Forest Ecology and Management",
         "doi": "10.1016/j.foreco.2026.124447"
+      },
+      {
+        "year": 2026,
+        "date": "2026-12-24",
+        "title": "Visia morganiae (Batrachospermales, Rhodophyta), a new pseudocryptic freshwater red alga from Taiwan sister to Australian V. verviridis",
+        "journal": "Phycologia",
+        "doi": "10.1080/00318884.2026.2776933"
       },
       {
         "year": 2026,
@@ -629,6 +643,13 @@
       }
     ],
     "shao-lun-liu": [
+      {
+        "year": 2026,
+        "date": "2026-12-24",
+        "title": "Visia morganiae (Batrachospermales, Rhodophyta), a new pseudocryptic freshwater red alga from Taiwan sister to Australian V. verviridis",
+        "journal": "Phycologia",
+        "doi": "10.1080/00318884.2026.2776933"
+      },
       {
         "year": 2026,
         "date": "2026-08-01",
@@ -914,6 +935,13 @@
     ],
     "chung-te-chang": [
       {
+        "year": 2027,
+        "date": "2027-01-01",
+        "title": "Spatiotemporal dynamics of canopy litterfall and fine-root production in subtropical humid forests and challenges for remote sensing-based regional monitoring",
+        "journal": "Forest Ecology and Management",
+        "doi": "10.1016/j.foreco.2026.124447"
+      },
+      {
         "year": 2026,
         "date": "2026-01-01",
         "title": "Divergent contributions of acidic and neutralization potential to precipitation acidity across Islet, Urban and Forest sites, northern Taiwan",
@@ -1129,17 +1157,17 @@
       },
       {
         "year": 2026,
+        "date": "2026-01-23",
+        "title": "Warm and cool temperatures decrease early‐life telomere length in wild pied flycatchers",
+        "journal": "Journal of Avian Biology",
+        "doi": "10.1002/jav.03511"
+      },
+      {
+        "year": 2026,
         "date": "2026-01-22",
         "title": "Can increased prenatal exposure to thyroid hormones alter physiology and behaviour in the long-term? Insights from an experimental study in Japanese quails",
         "journal": "PeerJ",
         "doi": "10.7717/peerj.20664"
-      },
-      {
-        "year": 2026,
-        "date": "2026-01-01",
-        "title": "Warm and cool temperatures decrease early‐life telomere length in wild pied flycatchers",
-        "journal": "Journal of Avian Biology",
-        "doi": "10.1002/jav.03511"
       },
       {
         "year": 2026,
@@ -1171,7 +1199,7 @@
       },
       {
         "year": 2023,
-        "date": "2023-10-01",
+        "date": "2023-10-03",
         "title": "From maternal glucocorticoid and thyroid hormones to epigenetic regulation of offspring gene expression: An experimental study in a wild bird species",
         "journal": "Evolutionary Applications",
         "doi": "10.1111/eva.13598"
